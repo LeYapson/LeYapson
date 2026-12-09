@@ -4,24 +4,38 @@
   "account_id": 103142250,
   "range": {
     "from": "2022-01-01",
-    "to": "2026-12-07"
+    "to": "2026-12-08"
   },
-  "observed_on": "2026-12-07",
-  "collected_with": "gitbonsai 0.6.4",
+  "observed_on": "2026-12-08",
+  "collected_with": "gitbonsai 0.7.0",
   "language_colors": {
+    "Batchfile": "#c1f12e",
+    "Blade": "#f7523f",
+    "C": "#555555",
     "C#": "#7355dd",
     "C++": "#f34b7d",
+    "CMake": "#da3434",
     "CSS": "#663399",
+    "Cython": "#fedf5b",
     "Dart": "#00b4ab",
+    "Dockerfile": "#384d54",
+    "GAP": "#0000cc",
     "GDScript": "#355570",
     "Go": "#00add8",
+    "HCL": "#844fba",
     "HTML": "#e34c26",
     "Java": "#b07219",
     "JavaScript": "#f1e05a",
+    "Jinja": "#a52a22",
+    "Jupyter Notebook": "#da5b0b",
     "Kotlin": "#a97bff",
+    "Makefile": "#427819",
     "PHP": "#4f5d95",
+    "PowerShell": "#012456",
     "Python": "#3572a5",
+    "Rust": "#dea584",
     "Shell": "#89e051",
+    "Swift": "#f05138",
     "TypeScript": "#3178c6",
     "Vue": "#41b883"
   },
@@ -98,14 +112,15 @@
       "date": "2022-12-08",
       "total": 3,
       "by_language": {
-        "Go": 3
+        "Go": 2,
+        "HTML": 1
       }
     },
     {
       "date": "2022-12-13",
       "total": 1,
       "by_language": {
-        "Go": 1
+        "CSS": 1
       }
     },
     {
@@ -119,42 +134,49 @@
       "date": "2023-01-05",
       "total": 7,
       "by_language": {
-        "Go": 7
+        "CSS": 1,
+        "Go": 4,
+        "HTML": 2
       }
     },
     {
       "date": "2023-01-09",
       "total": 5,
       "by_language": {
-        "Go": 5
+        "Go": 4,
+        "HTML": 1
       }
     },
     {
       "date": "2023-01-16",
       "total": 7,
       "by_language": {
-        "Go": 7
+        "CSS": 1,
+        "Go": 4,
+        "HTML": 2
       }
     },
     {
       "date": "2023-01-17",
       "total": 3,
       "by_language": {
-        "Go": 3
+        "CSS": 1,
+        "Go": 2
       }
     },
     {
       "date": "2023-01-22",
       "total": 1,
       "by_language": {
-        "Go": 1
+        "HTML": 1
       }
     },
     {
       "date": "2023-01-23",
       "total": 3,
       "by_language": {
-        "Go": 3
+        "CSS": 1,
+        "Go": 2
       }
     },
     {
@@ -168,7 +190,7 @@
       "date": "2023-01-26",
       "total": 4,
       "by_language": {
-        "Go": 1,
+        "HTML": 1,
         "JavaScript": 3
       }
     },
@@ -176,29 +198,31 @@
       "date": "2023-01-30",
       "total": 5,
       "by_language": {
-        "Go": 5
+        "Go": 4,
+        "HTML": 1
       }
     },
     {
       "date": "2023-01-31",
       "total": 2,
       "by_language": {
-        "Go": 2
+        "CSS": 1,
+        "Go": 1
       }
     },
     {
       "date": "2023-02-02",
       "total": 3,
       "by_language": {
-        "Go": 1,
-        "HTML": 2
+        "HTML": 3
       }
     },
     {
       "date": "2023-02-03",
       "total": 3,
       "by_language": {
-        "HTML": 3
+        "Go": 1,
+        "HTML": 2
       }
     },
     {
@@ -226,7 +250,7 @@
       "date": "2023-02-15",
       "total": 1,
       "by_language": {
-        "HTML": 1
+        "Go": 1
       }
     },
     {
@@ -247,7 +271,8 @@
       "date": "2023-02-20",
       "total": 3,
       "by_language": {
-        "HTML": 3
+        "HTML": 2,
+        "JavaScript": 1
       }
     },
     {
@@ -261,7 +286,7 @@
       "date": "2023-02-26",
       "total": 1,
       "by_language": {
-        "HTML": 1
+        "Go": 1
       }
     },
     {
@@ -275,7 +300,8 @@
       "date": "2023-03-07",
       "total": 7,
       "by_language": {
-        "HTML": 7
+        "Go": 1,
+        "HTML": 6
       }
     },
     {
@@ -430,7 +456,8 @@
       "date": "2023-06-28",
       "total": 2,
       "by_language": {
-        "HTML": 2
+        "Go": 1,
+        "HTML": 1
       }
     },
     {
@@ -643,7 +670,8 @@
       "date": "2024-02-13",
       "total": 10,
       "by_language": {
-        "JavaScript": 10
+        "CSS": 1,
+        "JavaScript": 9
       }
     },
     {
@@ -682,7 +710,8 @@
       "date": "2024-03-24",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "JavaScript": 2
       }
     },
     {
@@ -703,7 +732,8 @@
       "date": "2024-04-23",
       "total": 2,
       "by_language": {
-        "HTML": 2
+        "Go": 1,
+        "HTML": 1
       }
     },
     {
@@ -731,7 +761,7 @@
       "date": "2024-05-11",
       "total": 1,
       "by_language": {
-        "GDScript": 1
+        "GAP": 1
       }
     },
     {
@@ -766,7 +796,7 @@
       "date": "2024-05-21",
       "total": 1,
       "by_language": {
-        "GDScript": 1
+        "GAP": 1
       }
     },
     {
@@ -801,14 +831,15 @@
       "date": "2024-05-30",
       "total": 1,
       "by_language": {
-        "GDScript": 1
+        "GAP": 1
       }
     },
     {
       "date": "2024-06-07",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -849,7 +880,8 @@
       "date": "2024-09-05",
       "total": 19,
       "by_language": {
-        "JavaScript": 19
+        "CSS": 2,
+        "JavaScript": 17
       }
     },
     {
@@ -899,21 +931,24 @@
       "date": "2024-12-13",
       "total": 3,
       "by_language": {
-        "HTML": 3
+        "CSS": 1,
+        "HTML": 2
       }
     },
     {
       "date": "2024-12-14",
       "total": 5,
       "by_language": {
-        "HTML": 5
+        "HTML": 4,
+        "JavaScript": 1
       }
     },
     {
       "date": "2024-12-15",
       "total": 4,
       "by_language": {
-        "HTML": 4
+        "CSS": 1,
+        "HTML": 3
       }
     },
     {
@@ -927,7 +962,8 @@
       "date": "2025-01-05",
       "total": 2,
       "by_language": {
-        "PHP": 2
+        "Blade": 1,
+        "PHP": 1
       }
     },
     {
@@ -951,7 +987,8 @@
       "date": "2025-01-30",
       "total": 8,
       "by_language": {
-        "JavaScript": 8
+        "CSS": 1,
+        "JavaScript": 7
       }
     },
     {
@@ -972,7 +1009,7 @@
       "date": "2025-02-04",
       "total": 1,
       "by_language": {
-        "CSS": 1
+        "HTML": 1
       }
     },
     {
@@ -1014,7 +1051,7 @@
       "date": "2025-02-26",
       "total": 1,
       "by_language": {
-        "JavaScript": 1
+        "Python": 1
       }
     },
     {
@@ -1063,7 +1100,8 @@
       "date": "2025-04-02",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1217,63 +1255,72 @@
       "date": "2025-10-07",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2025-10-10",
       "total": 1,
       "by_language": {
-        "JavaScript": 1
+        "HTML": 1
       }
     },
     {
       "date": "2025-10-11",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2025-10-12",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "HTML": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2025-10-13",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "HTML": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2025-10-16",
       "total": 22,
       "by_language": {
-        "JavaScript": 22
+        "JavaScript": 19,
+        "TypeScript": 3
       }
     },
     {
       "date": "2025-10-17",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "JavaScript": 2,
+        "TypeScript": 1
       }
     },
     {
       "date": "2025-10-21",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2025-11-01",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "CSS": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1285,7 +1332,9 @@
       "date": "2025-11-06",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "HTML": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1394,15 +1443,18 @@
       "date": "2026-04-14",
       "total": 11,
       "by_language": {
-        "Vue": 11
+        "Go": 4,
+        "JavaScript": 1,
+        "Vue": 6
       }
     },
     {
       "date": "2026-04-16",
       "total": 16,
       "by_language": {
-        "JavaScript": 1,
-        "Vue": 15
+        "Go": 6,
+        "JavaScript": 3,
+        "Vue": 7
       }
     },
     {
@@ -1441,44 +1493,58 @@
       "date": "2026-05-04",
       "total": 11,
       "by_language": {
-        "Vue": 11
+        "Go": 4,
+        "JavaScript": 1,
+        "Shell": 1,
+        "Vue": 5
       }
     },
     {
       "date": "2026-05-05",
       "total": 19,
       "by_language": {
-        "Vue": 19
+        "Go": 8,
+        "JavaScript": 2,
+        "Vue": 9
       }
     },
     {
       "date": "2026-05-07",
       "total": 6,
       "by_language": {
-        "Vue": 6
+        "Go": 2,
+        "HTML": 1,
+        "Vue": 3
       }
     },
     {
       "date": "2026-05-26",
       "total": 20,
       "by_language": {
-        "JavaScript": 5,
-        "Vue": 15
+        "CSS": 2,
+        "Go": 6,
+        "HTML": 2,
+        "JavaScript": 3,
+        "Vue": 7
       }
     },
     {
       "date": "2026-05-29",
       "total": 9,
       "by_language": {
-        "Vue": 9
+        "Go": 3,
+        "JavaScript": 1,
+        "Vue": 5
       }
     },
     {
       "date": "2026-06-15",
       "total": 21,
       "by_language": {
+        "Go": 8,
         "JavaScript": 2,
-        "Vue": 17
+        "Shell": 1,
+        "Vue": 8
       },
       "private": 2
     },
@@ -1486,50 +1552,71 @@
       "date": "2026-06-16",
       "total": 33,
       "by_language": {
-        "Vue": 33
+        "CSS": 1,
+        "Go": 12,
+        "JavaScript": 4,
+        "Vue": 16
       }
     },
     {
       "date": "2026-06-17",
       "total": 21,
       "by_language": {
-        "Vue": 21
+        "Go": 8,
+        "JavaScript": 2,
+        "Shell": 1,
+        "Vue": 10
       }
     },
     {
       "date": "2026-06-18",
       "total": 13,
       "by_language": {
-        "Vue": 13
+        "Dockerfile": 1,
+        "Go": 5,
+        "JavaScript": 1,
+        "Vue": 6
       }
     },
     {
       "date": "2026-06-19",
       "total": 20,
       "by_language": {
-        "Vue": 20
+        "Go": 8,
+        "JavaScript": 2,
+        "Vue": 10
       }
     },
     {
       "date": "2026-06-22",
       "total": 40,
       "by_language": {
-        "Vue": 40
+        "Go": 16,
+        "JavaScript": 4,
+        "Shell": 1,
+        "Vue": 19
       }
     },
     {
       "date": "2026-06-23",
       "total": 8,
       "by_language": {
-        "Vue": 8
+        "Go": 3,
+        "JavaScript": 1,
+        "Vue": 4
       }
     },
     {
       "date": "2026-06-24",
       "total": 30,
       "by_language": {
-        "JavaScript": 4,
-        "Vue": 24
+        "C": 1,
+        "Go": 9,
+        "HTML": 1,
+        "JavaScript": 3,
+        "Python": 1,
+        "Rust": 1,
+        "Vue": 12
       },
       "private": 2
     },
@@ -1537,22 +1624,29 @@
       "date": "2026-06-25",
       "total": 28,
       "by_language": {
-        "JavaScript": 2,
-        "Vue": 26
+        "C#": 1,
+        "Go": 10,
+        "JavaScript": 4,
+        "Shell": 1,
+        "Vue": 12
       }
     },
     {
       "date": "2026-06-27",
       "total": 4,
       "by_language": {
-        "Vue": 4
+        "CSS": 1,
+        "Go": 1,
+        "Vue": 2
       }
     },
     {
       "date": "2026-06-29",
       "total": 16,
       "by_language": {
-        "Vue": 13
+        "Go": 6,
+        "JavaScript": 1,
+        "Vue": 6
       },
       "private": 3
     },
@@ -1560,56 +1654,68 @@
       "date": "2026-06-30",
       "total": 4,
       "by_language": {
-        "Python": 3
+        "HTML": 1,
+        "Python": 2
       }
     },
     {
       "date": "2026-07-01",
       "total": 10,
       "by_language": {
-        "Vue": 10
+        "Go": 3,
+        "JavaScript": 2,
+        "Vue": 5
       }
     },
     {
       "date": "2026-07-02",
       "total": 4,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "HTML": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2026-07-03",
       "total": 6,
       "by_language": {
-        "Vue": 6
+        "Go": 3,
+        "Vue": 3
       }
     },
     {
       "date": "2026-07-04",
       "total": 15,
       "by_language": {
-        "Vue": 15
+        "Go": 5,
+        "JavaScript": 2,
+        "Shell": 1,
+        "Vue": 7
       }
     },
     {
       "date": "2026-07-06",
       "total": 4,
       "by_language": {
-        "Vue": 4
+        "Go": 2,
+        "Vue": 2
       }
     },
     {
       "date": "2026-07-07",
       "total": 3,
       "by_language": {
-        "Vue": 3
+        "Go": 1,
+        "Vue": 2
       }
     },
     {
       "date": "2026-07-11",
       "total": 4,
       "by_language": {
-        "Vue": 4
+        "Go": 2,
+        "Vue": 2
       }
     },
     {
@@ -1623,8 +1729,7 @@
       "date": "2026-07-18",
       "total": 4,
       "by_language": {
-        "JavaScript": 1,
-        "Vue": 1
+        "JavaScript": 2
       },
       "private": 2
     },
@@ -1632,7 +1737,9 @@
       "date": "2026-07-21",
       "total": 6,
       "by_language": {
-        "HTML": 6
+        "CSS": 1,
+        "HTML": 4,
+        "JavaScript": 1
       }
     },
     {
@@ -1646,7 +1753,10 @@
       "date": "2026-07-26",
       "total": 41,
       "by_language": {
-        "Vue": 40
+        "Go": 16,
+        "JavaScript": 4,
+        "Shell": 1,
+        "Vue": 19
       },
       "private": 1
     },
@@ -1654,28 +1764,34 @@
       "date": "2026-07-28",
       "total": 15,
       "by_language": {
-        "Vue": 15
+        "Go": 6,
+        "HTML": 1,
+        "JavaScript": 1,
+        "Vue": 7
       }
     },
     {
       "date": "2026-07-30",
       "total": 9,
       "by_language": {
-        "Vue": 9
+        "Go": 3,
+        "JavaScript": 1,
+        "Vue": 5
       }
     },
     {
       "date": "2026-08-06",
       "total": 2,
       "by_language": {
-        "JavaScript": 2
+        "HTML": 1,
+        "JavaScript": 1
       }
     },
     {
       "date": "2026-08-08",
       "total": 1,
       "by_language": {
-        "JavaScript": 1
+        "CSS": 1
       }
     },
     {
@@ -1706,7 +1822,10 @@
       "date": "2026-08-22",
       "total": 11,
       "by_language": {
-        "Vue": 11
+        "Dockerfile": 1,
+        "Go": 4,
+        "JavaScript": 1,
+        "Vue": 5
       }
     },
     {
@@ -1726,21 +1845,24 @@
       "date": "2026-10-06",
       "total": 9,
       "by_language": {
-        "Dart": 9
+        "Dart": 8,
+        "JavaScript": 1
       }
     },
     {
       "date": "2026-10-08",
       "total": 16,
       "by_language": {
-        "Dart": 16
+        "C++": 1,
+        "Dart": 15
       }
     },
     {
       "date": "2026-10-09",
       "total": 6,
       "by_language": {
-        "Dart": 6
+        "Dart": 5,
+        "JavaScript": 1
       }
     },
     {
@@ -1754,29 +1876,34 @@
       "date": "2026-10-27",
       "total": 3,
       "by_language": {
-        "JavaScript": 3
+        "CSS": 1,
+        "JavaScript": 2
       }
     },
     {
       "date": "2026-10-28",
       "total": 7,
       "by_language": {
-        "Dart": 7
+        "CMake": 1,
+        "Dart": 6
       }
     },
     {
       "date": "2026-10-29",
       "total": 21,
       "by_language": {
-        "Dart": 21
+        "Dart": 20,
+        "JavaScript": 1
       }
     },
     {
       "date": "2026-10-30",
       "total": 17,
       "by_language": {
-        "Dart": 16,
-        "JavaScript": 1
+        "Dart": 14,
+        "HTML": 1,
+        "JavaScript": 1,
+        "Kotlin": 1
       }
     },
     {
@@ -1790,8 +1917,9 @@
       "date": "2026-11-04",
       "total": 15,
       "by_language": {
-        "Dart": 13,
-        "Go": 2
+        "Dart": 12,
+        "Go": 2,
+        "JavaScript": 1
       }
     },
     {
@@ -1805,30 +1933,36 @@
       "date": "2026-11-06",
       "total": 9,
       "by_language": {
-        "Dart": 9
+        "C++": 1,
+        "Dart": 8
       }
     },
     {
       "date": "2026-11-07",
       "total": 15,
       "by_language": {
-        "Dart": 15
+        "Dart": 14,
+        "JavaScript": 1
       }
     },
     {
       "date": "2026-11-16",
       "total": 46,
       "by_language": {
-        "Dart": 46
+        "C++": 1,
+        "CMake": 1,
+        "Dart": 42,
+        "JavaScript": 2
       }
     },
     {
       "date": "2026-11-17",
       "total": 12,
       "by_language": {
-        "Dart": 8
+        "Dart": 7,
+        "JavaScript": 1
       },
-      "private": 4
+      "private": 3
     },
     {
       "date": "2026-11-18",
@@ -1848,7 +1982,9 @@
       "date": "2026-11-20",
       "total": 19,
       "by_language": {
-        "Dart": 16,
+        "CMake": 1,
+        "Dart": 14,
+        "JavaScript": 1,
         "Kotlin": 3
       }
     },
@@ -1864,7 +2000,7 @@
       "date": "2026-12-02",
       "total": 2,
       "by_language": {},
-      "private": 2
+      "private": 1
     },
     {
       "date": "2026-12-05",
@@ -1879,6 +2015,12 @@
       "by_language": {
         "Dart": 4
       }
+    },
+    {
+      "date": "2026-12-08",
+      "total": 11,
+      "by_language": {},
+      "private": 8
     }
   ],
   "truncated_windows": [],
