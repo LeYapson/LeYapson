@@ -4,9 +4,9 @@
   "account_id": 103142250,
   "range": {
     "from": "2022-01-01",
-    "to": "2026-12-08"
+    "to": "2026-12-14"
   },
-  "observed_on": "2026-12-08",
+  "observed_on": "2026-12-14",
   "collected_with": "gitbonsai 0.7.0",
   "language_colors": {
     "Batchfile": "#c1f12e",
@@ -1662,8 +1662,8 @@
       "date": "2026-07-01",
       "total": 10,
       "by_language": {
-        "Go": 3,
-        "JavaScript": 2,
+        "Go": 4,
+        "JavaScript": 1,
         "Vue": 5
       }
     },
@@ -1680,7 +1680,8 @@
       "date": "2026-07-03",
       "total": 6,
       "by_language": {
-        "Go": 3,
+        "Go": 2,
+        "JavaScript": 1,
         "Vue": 3
       }
     },
@@ -1688,8 +1689,8 @@
       "date": "2026-07-04",
       "total": 15,
       "by_language": {
-        "Go": 5,
-        "JavaScript": 2,
+        "Go": 6,
+        "JavaScript": 1,
         "Shell": 1,
         "Vue": 7
       }
@@ -1698,7 +1699,8 @@
       "date": "2026-07-06",
       "total": 4,
       "by_language": {
-        "Go": 2,
+        "Go": 1,
+        "JavaScript": 1,
         "Vue": 2
       }
     },
@@ -1706,16 +1708,16 @@
       "date": "2026-07-07",
       "total": 3,
       "by_language": {
-        "Go": 1,
-        "Vue": 2
+        "Go": 2,
+        "Vue": 1
       }
     },
     {
       "date": "2026-07-11",
       "total": 4,
       "by_language": {
-        "Go": 2,
-        "Vue": 2
+        "Go": 1,
+        "Vue": 3
       }
     },
     {
@@ -1729,7 +1731,8 @@
       "date": "2026-07-18",
       "total": 4,
       "by_language": {
-        "JavaScript": 2
+        "Go": 1,
+        "JavaScript": 1
       },
       "private": 2
     },
@@ -1753,10 +1756,11 @@
       "date": "2026-07-26",
       "total": 41,
       "by_language": {
-        "Go": 16,
-        "JavaScript": 4,
-        "Shell": 1,
-        "Vue": 19
+        "CSS": 1,
+        "Go": 15,
+        "HTML": 1,
+        "JavaScript": 3,
+        "Vue": 20
       },
       "private": 1
     },
@@ -1765,8 +1769,7 @@
       "total": 15,
       "by_language": {
         "Go": 6,
-        "HTML": 1,
-        "JavaScript": 1,
+        "JavaScript": 2,
         "Vue": 7
       }
     },
@@ -1776,22 +1779,23 @@
       "by_language": {
         "Go": 3,
         "JavaScript": 1,
-        "Vue": 5
+        "Shell": 1,
+        "Vue": 4
       }
     },
     {
       "date": "2026-08-06",
       "total": 2,
       "by_language": {
-        "HTML": 1,
-        "JavaScript": 1
+        "CSS": 1,
+        "HTML": 1
       }
     },
     {
       "date": "2026-08-08",
       "total": 1,
       "by_language": {
-        "CSS": 1
+        "JavaScript": 1
       }
     },
     {
@@ -1822,8 +1826,7 @@
       "date": "2026-08-22",
       "total": 11,
       "by_language": {
-        "Dockerfile": 1,
-        "Go": 4,
+        "Go": 5,
         "JavaScript": 1,
         "Vue": 5
       }
@@ -1877,7 +1880,8 @@
       "total": 3,
       "by_language": {
         "CSS": 1,
-        "JavaScript": 2
+        "HTML": 1,
+        "JavaScript": 1
       }
     },
     {
@@ -1901,8 +1905,7 @@
       "total": 17,
       "by_language": {
         "Dart": 14,
-        "HTML": 1,
-        "JavaScript": 1,
+        "JavaScript": 2,
         "Kotlin": 1
       }
     },
@@ -1980,10 +1983,10 @@
     },
     {
       "date": "2026-11-20",
-      "total": 19,
+      "total": 21,
       "by_language": {
         "CMake": 1,
-        "Dart": 14,
+        "Dart": 16,
         "JavaScript": 1,
         "Kotlin": 3
       }
@@ -2000,27 +2003,56 @@
       "date": "2026-12-02",
       "total": 2,
       "by_language": {},
-      "private": 1
+      "private": 2
     },
     {
       "date": "2026-12-05",
-      "total": 1,
+      "total": 3,
       "by_language": {
-        "Dart": 1
+        "Dart": 3
       }
     },
     {
       "date": "2026-12-07",
-      "total": 4,
+      "total": 8,
       "by_language": {
-        "Dart": 4
+        "Dart": 7,
+        "JavaScript": 1
       }
     },
     {
       "date": "2026-12-08",
       "total": 11,
       "by_language": {},
-      "private": 8
+      "private": 10
+    },
+    {
+      "date": "2026-12-09",
+      "total": 8,
+      "by_language": {},
+      "private": 7
+    },
+    {
+      "date": "2026-12-10",
+      "total": 29,
+      "by_language": {
+        "C++": 1,
+        "Dart": 11
+      },
+      "private": 15
+    },
+    {
+      "date": "2026-12-11",
+      "total": 17,
+      "by_language": {},
+      "private": 15
+    },
+    {
+      "date": "2026-12-14",
+      "total": 2,
+      "by_language": {
+        "Dart": 2
+      }
     }
   ],
   "truncated_windows": [],
